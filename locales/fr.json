@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "title": "FENHAB Solutions Inc. | Fenetres, portes et exterieurs a Ottawa",
+    "description": "Fenetres, portes, portes de garage, revetement, plans de nettoyage et services exterieurs haut de gamme a Ottawa."
+  },
+  "brand": "FENHAB Solutions Inc.",
+  "nav": {
+    "home": "Accueil",
+    "about": "A propos",
+    "windows": "Fenetres",
+    "awning": "Fenetres a auvent",
+    "bayBow": "Fenetres en baie et arquees",
+    "casement": "Fenetres a battant",
+    "endVent": "Fenetres a ouverture laterale",
+    "slider": "Fenetres coulissantes et doubles",
+    "hung": "Fenetres a guillotine et doubles",
+    "doors": "Portes",
+    "front": "Portes d'entree",
+    "patio": "Portes patio",
+    "garage": "Portes de garage",
+    "siding": "Revetement",
+    "cleaning": "Plan de nettoyage",
+    "gallery": "Galerie",
+    "contact": "Contact"
+  },
+  "cta": {
+    "quote": "Obtenir un devis gratuit",
+    "discount": "Obtenir ma reduction",
+    "call": "Appeler maintenant",
+    "apply": "Faire une demande",
+    "windows": "Voir toutes les fenetres",
+    "gallery": "Voir toute la galerie"
+  },
+  "home": {
+    "hero": {
+      "title": "Fenetres, portes, portes de garage et revetement a Ottawa",
+      "subtitle": "Qualite et service haut de gamme pour des maisons axees sur le confort, la confiance et le climat canadien."
+    },
+    "why": {
+      "title": "Pourquoi choisir FENHAB?",
+      "text": "Votre maison merite plus qu'une installation. Elle merite une transformation qui ameliore le confort, l'apparence, l'efficacite et la tranquillite d'esprit.",
+      "cards": [
+        { "title": "Efficacite energetique", "text": "Des systemes de fenetres et portes qui reduisent les courants d'air et gardent la maison confortable." },
+        { "title": "Durabilite et resistance", "text": "Des produits choisis pour les hivers d'Ottawa, les etes humides et la performance durable." },
+        { "title": "Apparence moderne", "text": "Des styles, finis et details qui rehaussent l'apparence et la valeur de votre maison." },
+        { "title": "Installation attentionnee", "text": "Une equipe professionnelle qui ecoute d'abord, communique clairement et installe avec precision." }
+      ]
+    },
+    "trust": {
+      "eyebrow": "La difference FENHAB",
+      "title": "Votre confort est notre priorite.",
+      "text": "FENHAB repose sur une promesse simple: comprendre les gens d'abord, puis recommander la bonne solution. De la premiere consultation a l'installation finale, l'experience est claire, respectueuse et sans stress.",
+      "quote": "Chaque famille merite une maison en laquelle elle peut avoir confiance.",
+      "author": "Jose Lyonel Eyaba-Omboua, fondateur et PDG"
+    },
+    "windowsTitle": "Fenetres",
+    "doorsTitle": "Portes",
+    "servicesTitle": "Services additionnels",
+    "servicesText": "Un accompagnement complet pour l'exterieur, du revetement et des portes de garage aux plans de nettoyage et au financement flexible.",
+    "servicesBadge": "Soutien exterieur",
+    "servicesBadgeText": "Protegez, rafraichissez et financez votre prochaine amelioration.",
+    "galleryTitle": "Projets recents",
+    "ctaTitle": "Ameliorez votre maison des aujourd'hui"
+  },
+  "scheduler": {
+    "eyebrow": "Rendez-vous pour devis",
+    "title": "Planifier votre devis gratuit",
+    "summary": "Choisissez un moment prefere pour la visite et indiquez les travaux souhaites. Notre equipe confirmera votre rendez-vous.",
+    "service": "Type de projet",
+    "date": "Date preferee",
+    "time": "Heure preferee",
+    "button": "Planifier le rendez-vous",
+    "placeholder": "Decrivez les fenetres, portes, revetements ou travaux exterieurs dont vous avez besoin.",
+    "confirmation": "Rendez-vous demande",
+    "promiseEyebrow": "Prochaines etapes",
+    "promiseTitle": "Suivi rapide, prix clairs.",
+    "promiseText": "Nous examinons votre demande, confirmons la plage horaire, puis preparons un devis adapte a votre maison et a votre budget.",
+    "services": [
+      "Fenetres",
+      "Portes",
+      "Revetement",
+      "Plan de nettoyage",
+      "Projet exterieur complet"
+    ],
+    "times": [
+      "Matin, 9 h - 12 h",
+      "Apres-midi, 12 h - 16 h",
+      "Soir, 16 h - 19 h"
+    ],
+    "steps": [
+      { "title": "Choisir un moment", "text": "Selectionnez le type de projet et la plage horaire preferee." },
+      { "title": "Evaluation a domicile", "text": "Nous discutons des mesures, materiaux, priorites et budget." },
+      { "title": "Devis clair", "text": "Vous recevez des options pratiques avec les prochaines etapes et le financement." }
+    ]
+  },
+  "pages": {
+    "about": {
+      "title": "A propos",
+      "summary": "Une entreprise exterieure axee sur la famille, la confiance, le confort et un accompagnement clair.",
+      "heading": "Nous aidons a creer des maisons securitaires, efficaces et personnelles.",
+      "body": "FENHAB Solutions Inc. croit qu'une maison est plus qu'un endroit ou vivre. C'est la que se trouvent le confort, les souvenirs et la vie quotidienne. Nous offrons des fenetres, portes, revetements et services exterieurs haut de gamme avec une approche sans pression, une communication claire et une installation professionnelle du debut a la fin.",
+      "eyebrow": "Notre mission",
+      "purposeTitle": "Rebatir la confiance dans la renovation residentielle.",
+      "badgeLabel": "Mentalite de service cinq etoiles",
+      "badgeTop": "5-Star",
+      "badgeBottom": "Service Mindset",
+      "story": [
+        "Chez <strong>FENHAB Solutions</strong>, nous savons que choisir un entrepreneur est une decision personnelle. Trop de proprietaires ont connu de grandes promesses, des prix peu clairs, du travail presse et le stress de corriger les problemes apres les travaux.",
+        "C'est pourquoi notre entreprise repose sur la transparence, la responsabilite et une vraie attention aux gens. Nous prenons le temps de comprendre votre maison, d'expliquer vos options et de recommander des solutions adaptees a votre confort, votre budget et vos projets a long terme.",
+        "Nous sommes specialises dans les fenetres, portes, portes de garage, revetements et services exterieurs de qualite, pour reunir confort, efficacite energetique et belle apparence. Comme entreprise familiale au service d'Ottawa, nous traitons chaque maison avec soin parce qu'elle compte pour vous.",
+        "De la premiere conversation a l'installation finale, notre objectif est simple: des conseils honnetes, un travail soigne, une communication claire et des resultats dont vous serez fier pendant des annees."
+      ],
+      "proofEyebrow": "Soin local",
+      "proofTitle": "Une maison, une famille, une solution a la fois.",
+      "proofText": "Chaque projet suit la meme promesse: sans pression, sans surprises, avec une equipe presente du debut a la fin.",
+      "values": [
+        { "title": "Conseils honnetes", "text": "Nous expliquons les options clairement pour vous aider a prendre des decisions en confiance." },
+        { "title": "Travail soigne", "text": "Nos installations sont pensees pour la durabilite, la performance face au climat et une finition propre." },
+        { "title": "Relations durables", "text": "Nous ameliorons les maisons tout en batissant la confiance avec les familles qui y vivent." }
+      ],
+      "journeyEyebrow": "Avancez avec nous",
+      "journeyTitle": "Rendons votre prochain projet clair, confortable et vraiment utile.",
+      "journeyText": "Contactez-nous aujourd'hui pour planifier une consultation et commencer votre parcours vers une maison plus belle, confortable et efficace. Chez FENHAB Solutions Inc., nous n'ameliorons pas seulement des maisons. Nous creons des relations durables et des espaces ou la vie se deroule."
+    },
+    "siding": {
+      "title": "Revetement",
+      "summary": "Protegez votre maison tout en rehaussant son apparence.",
+      "heading": "Des solutions de revetement pour la meteo d'Ottawa.",
+      "body": "Des solutions de revetement qui protegent votre maison, ameliorent l'isolation, reduisent l'entretien exterieur et donnent une apparence plus moderne.",
+      "eyebrow": "Amelioration exterieure",
+      "benefits": ["Protection contre la meteo", "Apparence moderne", "Moins d'entretien exterieur"],
+      "supportTitle": "Pense pour votre maison et votre budget.",
+      "supportText": "Nous vous aidons a comparer les options de revetement, couleurs, profils et details exterieurs pour un resultat propre, durable et adapte a votre maison.",
+      "supportBadge": "Soutien exterieur",
+      "supportBadgeText": "Une meilleure enveloppe, une finition plus nette et des conseils pratiques du devis a la fin des travaux."
+    },
+    "cleaning": {
+      "title": "Plan de nettoyage",
+      "summary": "Vitres claires, surfaces propres et entretien fiable.",
+      "heading": "Nettoyage exterieur professionnel.",
+      "body": "Services professionnels de nettoyage pour les fenetres et les surfaces exterieures. Offerts en service ponctuel ou en plans d'entretien planifies.",
+      "eyebrow": "Entretien exterieur",
+      "detail": "Nos plans de nettoyage aident votre maison a rester plus lumineuse, fraiche et facile a entretenir pendant les saisons changeantes d'Ottawa. Nous portons attention aux vitres, cadres, seuils et details exterieurs pour un resultat propre de l'interieur comme de l'exterieur.",
+      "benefits": ["Vitres interieures et exterieures", "Cadres, rails et seuils", "Visites ponctuelles ou saisonnieres"],
+      "mainImageAlt": "Vitres residentielles propres",
+      "accentImageAlt": "Service de nettoyage de fenetres en cours",
+      "servicesTitle": "Ce que nous nettoyons",
+      "servicesText": "Choisissez une visite ciblee ou un plan d'entretien pratique selon les surfaces qui demandent le plus d'attention.",
+      "services": [
+        { "title": "Vitres", "text": "Nettoyage detaille des vitres interieures et exterieures pour enlever poussiere, traces, marques et accumulation quotidienne." },
+        { "title": "Cadres et seuils", "text": "Attention soignee autour des fenetres, la ou la salete, le pollen et les debris s'accumulent souvent." },
+        { "title": "Rafraichissement exterieur", "text": "Soutien pour les surfaces visibles autour des fenetres et portes afin que l'ensemble paraisse plus propre." }
+      ],
+      "careTitle": "Entretien simple, resultat plus propre.",
+      "careText": "Un plan regulier aide a conserver l'apparence de vos fenetres et elements exterieurs apres l'installation. Nous recommandons un calendrier selon votre maison, les arbres autour, la poussiere de route et l'exposition au soleil et aux intemperies.",
+      "careBadge": "Entretien saisonnier",
+      "careBadgeText": "Une maison plus lumineuse avec moins d'accumulation et moins de nettoyages de derniere minute.",
+      "careImageAlt": "Fenetre propre et lumineuse",
+      "steps": [
+        { "title": "Revoir la maison", "text": "Nous confirmons les fenetres, portes et zones exterieures a nettoyer." },
+        { "title": "Nettoyer avec soin", "text": "Notre equipe travaille methodiquement autour des vitres, cadres et seuils." },
+        { "title": "Planifier la prochaine visite", "text": "Pour l'entretien, nous proposons un calendrier saisonnier simple." }
+      ]
+    }
+  },
+  "windows": {
+    "title": "Fenetres",
+    "summary": "Des fenetres qui apportent lumiere naturelle, confort, style et efficacite energetique aux maisons d'Ottawa.",
+    "items": [
+      { "title": "Fenetres a auvent", "text": "Ideales pour ventiler meme lorsqu'il pleut. Parfaites pour les salles de bain et les sous-sols." },
+      { "title": "Fenetres en baie et arquées", "text": "Agrandissent l'espace interieur et font entrer plus de lumiere naturelle avec une vue panoramique." },
+      { "title": "Fenetres a battant", "text": "Offrent une bonne circulation d'air, une forte etancheite et une performance energetique fiable." },
+      { "title": "Fenetres a ouverture laterale", "text": "Permettent l'aeration par les cotes tout en conservant une apparence moderne." },
+      { "title": "Fenetres coulissantes et doubles", "text": "Faciles a utiliser et parfaites pour les grandes ouvertures." },
+      { "title": "Fenetres a guillotine et doubles", "text": "Style classique avec ouverture verticale et nettoyage facilite." }
+    ],
+    "moreTitle": "Explorez d'autres styles de fenetres",
+    "moreText": "Comparez les options et choisissez le style adapte a votre maison, a la lumiere, a l'aeration et a votre budget.",
+    "details": {
+      "awning": {
+        "eyebrow": "Style de fenetre",
+        "heading": "De l'air frais, meme quand la meteo change.",
+        "body": "Les fenetres a auvent s'ouvrent vers l'exterieur par le bas, ce qui permet d'aerer tout en aidant a garder la pluie dehors. Elles conviennent bien aux salles de bain, sous-sols et pieces ou intimite et aeration sont importantes.",
+        "benefits": ["Bonne aeration", "Ouverture pratique sous la pluie", "Ideale pour les espaces compacts"]
+      },
+      "bay-bow": {
+        "eyebrow": "Style de fenetre",
+        "heading": "Plus de lumiere, plus de profondeur, plus de caractere.",
+        "body": "Les fenetres en baie et arquees agrandissent visuellement et physiquement l'espace, avec une vue plus lumineuse et un point focal naturel. Elles sont ideales pour les salons, salles a manger et pieces ou le confort et l'apparence comptent.",
+        "benefits": ["Vue panoramique", "Ajoute de l'espace interieur", "Belle apparence exterieure"]
+      },
+      "casement": {
+        "eyebrow": "Style de fenetre",
+        "heading": "Un design propre avec une etancheite solide.",
+        "body": "Les fenetres a battant s'ouvrent sur le cote pour offrir une excellente circulation d'air et se ferment fermement pour une bonne performance energetique. Elles conviennent aux maisons modernes comme traditionnelles.",
+        "benefits": ["Excellente aeration", "Bonne etancheite", "Utilisation facile"]
+      },
+      "end-vent": {
+        "eyebrow": "Style de fenetre",
+        "heading": "Grandes vues avec aeration laterale pratique.",
+        "body": "Les fenetres a ouverture laterale combinent une grande partie centrale fixe avec des sections ouvrantes sur les cotes. C'est un bon choix pour les grandes ouvertures avec lumiere naturelle, visibilite et aeration flexible.",
+        "benefits": ["Grande surface vitree", "Aeration laterale", "Look exterieur moderne"]
+      },
+      "slider": {
+        "eyebrow": "Style de fenetre",
+        "heading": "Ouverture fluide pour les grandes largeurs.",
+        "body": "Les fenetres coulissantes et doubles coulissantes se deplacent horizontalement, ce qui les rend faciles a utiliser dans les chambres, sous-sols et grandes ouvertures. Leur design simple offre une aeration pratique.",
+        "benefits": ["Design peu encombrant", "Facile a ouvrir", "Bien pour les pieces larges"]
+      },
+      "hung": {
+        "eyebrow": "Style de fenetre",
+        "heading": "Style classique avec flexibilite au quotidien.",
+        "body": "Les fenetres a guillotine et doubles offrent une apparence intemporelle avec une ouverture verticale. Elles sont populaires pour les chambres et les facades traditionnelles, avec des options qui facilitent l'aeration et le nettoyage.",
+        "benefits": ["Apparence classique", "Aeration flexible", "Entretien facile"]
+      }
+    }
+  },
+  "doors": {
+    "title": "Portes",
+    "summary": "Des systemes de portes concus pour ameliorer l'apparence, le confort, la securite et l'efficacite energetique.",
+    "items": [
+      { "title": "Portes d'entree", "text": "Des solutions securitaires, elegantes et econergetiques qui creent une premiere impression forte." },
+      { "title": "Portes patio", "text": "Portes coulissantes ou battantes qui apportent de la lumiere et relient les espaces interieurs et exterieurs." },
+      { "title": "Portes de garage", "text": "Portes durables et isolees concues pour la performance, la securite et l'attrait exterieur." }
+    ],
+    "moreTitle": "Explorez d'autres options de portes",
+    "moreText": "Comparez les portes d'entree, portes patio et portes de garage pour le confort, la securite et l'apparence.",
+    "details": {
+      "front": {
+        "eyebrow": "Style de porte",
+        "heading": "Une premiere impression plus forte pour votre maison.",
+        "body": "Les portes d'entree influencent l'apparence de votre maison de l'exterieur comme le confort a l'interieur. Nous vous aidons a choisir un systeme qui ameliore la securite, la protection contre la meteo, l'efficacite energetique et le style.",
+        "benefits": ["Entree securitaire", "Design econergetique", "Apparence personnalisee"]
+      },
+      "patio": {
+        "eyebrow": "Style de porte",
+        "heading": "Plus de lumiere dans la vie quotidienne.",
+        "body": "Les portes patio relient les espaces interieurs et exterieurs avec une ouverture fluide, beaucoup de lumiere naturelle et une isolation fiable. Elles sont ideales pour les cuisines, salles a manger, salons et acces a la cour.",
+        "benefits": ["Ouverture fluide", "Lumiere naturelle", "Connexion interieur-exterieur"]
+      },
+      "garage": {
+        "eyebrow": "Style de porte",
+        "heading": "Performance, securite et apparence dans une seule amelioration.",
+        "body": "Les portes de garage ont un grand impact sur le confort, la securite et l'apparence de votre maison. Nous installons des options durables concues pour la meteo d'Ottawa, l'utilisation quotidienne et une finition exterieure plus nette.",
+        "benefits": ["Construction durable", "Confort isole", "Apparence exterieure amelioree"]
+      }
+    }
+  },
+  "gallery": {
+    "title": "Galerie",
+    "summary": "Un apercu de nos fenetres, portes, revetements et projets exterieurs termines.",
+    "categories": {
+      "windows": "Fenetres",
+      "doors": "Portes",
+      "projects": "Projets"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "summary": "Parlez-nous de votre projet et notre equipe d'Ottawa vous repondra.",
+    "phone": "Telephone",
+    "email": "Courriel",
+    "address": "Adresse",
+    "map": "Carte vers FENHAB Solutions",
+    "form": {
+      "name": "Nom",
+      "phone": "Telephone",
+      "email": "Courriel",
+      "message": "Message",
+      "success": "Merci. Votre demande est prete a etre envoyee."
+    }
+  },
+  "footer": {
+    "summary": "Fenetres, portes, portes de garage, revetement et services exterieurs haut de gamme pour les maisons d'Ottawa et des environs.",
+    "quickLinks": "Liens rapides",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "© 2026 FENHAB Solutions Inc. Tous droits reserves.",
+    "region": "Au service d'Ottawa, Ontario",
+    "hoursTitle": "Heures d'ouverture",
+    "hours": [
+      "Lun-ven: 9 h - 18 h",
+      "Samedi: 9 h - 16 h",
+      "Dimanche: ferme"
+    ],
+    "appointment": "Bureau sur rendez-vous seulement."
+  }
+}

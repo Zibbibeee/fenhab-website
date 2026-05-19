@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "title": "FENHAB Solutions Inc. | Windows, Doors & Exteriors in Ottawa",
+    "description": "Premium windows, doors, siding, garage doors, cleaning plans, and exterior services in Ottawa."
+  },
+  "brand": "FENHAB Solutions Inc.",
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "windows": "Windows",
+    "awning": "Awning Windows",
+    "bayBow": "Bay & Bow Windows",
+    "casement": "Casement Windows",
+    "endVent": "End-Vent Windows",
+    "slider": "Slider & Double Slider Windows",
+    "hung": "Hung & Double Hung Windows",
+    "doors": "Doors",
+    "front": "Front Doors",
+    "patio": "Patio Doors",
+    "garage": "Garage Doors",
+    "siding": "Siding",
+    "cleaning": "Cleaning Plan",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "cta": {
+    "quote": "Get Free Quote",
+    "discount": "Claim My Discount",
+    "call": "Call Now",
+    "apply": "Apply Now",
+    "windows": "View All Windows",
+    "gallery": "View Full Gallery"
+  },
+  "home": {
+    "hero": {
+      "title": "Windows, Doors, Garage Doors & Siding in Ottawa",
+      "subtitle": "Premium quality and service for homes built around comfort, trust, and Canadian weather."
+    },
+    "why": {
+      "title": "Why Choose FENHAB?",
+      "text": "Your home deserves more than an installation. It deserves a transformation that improves comfort, beauty, efficiency, and peace of mind.",
+      "cards": [
+        { "title": "Energy Efficiency", "text": "Window and door systems that reduce drafts and help keep your home comfortable year-round." },
+        { "title": "Durability & Weather Resistance", "text": "Products selected for Ottawa winters, humid summers, and long-term everyday performance." },
+        { "title": "Modern Curb Appeal", "text": "Styles, finishes, and details that elevate the look and value of your home." },
+        { "title": "Personal Installation Care", "text": "A professional team that listens first, communicates clearly, and installs with precision." }
+      ]
+    },
+    "trust": {
+      "eyebrow": "The FENHAB difference",
+      "title": "Your comfort is our priority.",
+      "text": "FENHAB was built around a simple promise: understand people first, then recommend the right solution. From the first consultation to the final installation, the experience is designed to feel clear, respectful, and stress-free.",
+      "quote": "Every family deserves a home they can trust.",
+      "author": "Jose Lyonel Eyaba-Omboua, Founder & CEO"
+    },
+    "windowsTitle": "Windows",
+    "doorsTitle": "Doors",
+    "servicesTitle": "Additional Services",
+    "servicesText": "Complete exterior support, from siding and garage doors to cleaning plans and flexible financing.",
+    "servicesBadge": "Exterior support",
+    "servicesBadgeText": "Protect, refresh, and finance your next home upgrade.",
+    "galleryTitle": "Recent Projects",
+    "ctaTitle": "Upgrade Your Home Today"
+  },
+  "scheduler": {
+    "eyebrow": "Quote appointment",
+    "title": "Schedule Your Free Quote",
+    "summary": "Choose a preferred visit time and tell us what you want to upgrade. Our team will confirm your appointment.",
+    "service": "Project Type",
+    "date": "Preferred Date",
+    "time": "Preferred Time",
+    "button": "Schedule Quote Appointment",
+    "placeholder": "Tell us about the windows, doors, siding, or exterior work you need.",
+    "confirmation": "Requested appointment",
+    "promiseEyebrow": "What happens next",
+    "promiseTitle": "Fast follow-up, clear pricing.",
+    "promiseText": "We review your request, confirm the visit window, then prepare a quote built around your home and budget.",
+    "services": [
+      "Windows",
+      "Doors",
+      "Siding",
+      "Cleaning Plan",
+      "Full Exterior Project"
+    ],
+    "times": [
+      "Morning, 9 AM - 12 PM",
+      "Afternoon, 12 PM - 4 PM",
+      "Evening, 4 PM - 7 PM"
+    ],
+    "steps": [
+      { "title": "Book a time", "text": "Pick the project type and your preferred appointment window." },
+      { "title": "Home review", "text": "We discuss measurements, materials, priorities, and budget." },
+      { "title": "Clear quote", "text": "You receive practical options with next steps and financing support." }
+    ]
+  },
+  "pages": {
+    "about": {
+      "title": "About Us",
+      "summary": "A family-focused exterior company built on trust, comfort, and careful guidance.",
+      "heading": "We help shape homes that feel secure, efficient, and personal.",
+      "body": "FENHAB Solutions Inc. believes a home is more than a place to live. It is where comfort, memories, and everyday life happen. We provide premium windows, doors, siding, and exterior services with a no-pressure approach, clear communication, and professional installation from consultation to completion.",
+      "eyebrow": "Our purpose",
+      "purposeTitle": "Rebuilding trust in home improvement.",
+      "badgeLabel": "Five star service mindset",
+      "badgeTop": "5-Star",
+      "badgeBottom": "Service Mindset",
+      "story": [
+        "At <strong>FENHAB Solutions</strong>, we know choosing a contractor is personal. Too many homeowners have dealt with big promises, unclear pricing, rushed work, and the stress of fixing problems after the job is done.",
+        "That is why we built our company around transparency, accountability, and real care. We take the time to understand your home, explain your options, and recommend solutions that make sense for your comfort, budget, and long-term plans.",
+        "We specialize in high-quality windows, doors, garage doors, siding, and exterior services that bring comfort, energy efficiency, and curb appeal together. As a family-owned business serving Ottawa, we treat every home like it matters because to you, it does.",
+        "From your first conversation to the final installation, our goal is simple: honest advice, careful workmanship, clear communication, and results you will feel good about for years."
+      ],
+      "proofEyebrow": "Local care",
+      "proofTitle": "One home, one family, one solution at a time.",
+      "proofText": "Every project is guided by the same promise: no pressure, no surprises, and a team that stays with you from start to finish.",
+      "values": [
+        { "title": "Honest Guidance", "text": "We explain the options clearly so you can make confident decisions without pressure." },
+        { "title": "Careful Workmanship", "text": "Our installations are planned around durability, weather performance, and clean finishing details." },
+        { "title": "Lasting Relationships", "text": "We are here to improve homes and build trust with the families who live in them." }
+      ],
+      "journeyEyebrow": "Join us on this journey",
+      "journeyTitle": "Let us make your next upgrade feel clear, comfortable, and worth it.",
+      "journeyText": "Contact us today to schedule a consultation and start your journey toward a more beautiful, comfortable, and energy-efficient home. At FENHAB Solutions Inc., we are not just improving homes. We are building lasting relationships and creating spaces where life happens."
+    },
+    "siding": {
+      "title": "Siding",
+      "summary": "Protect your home while improving curb appeal.",
+      "heading": "Siding solutions for Ottawa weather.",
+      "body": "Siding solutions that help protect your home, improve insulation, reduce exterior maintenance, and create a cleaner, more modern appearance.",
+      "eyebrow": "Exterior upgrade",
+      "benefits": ["Weather protection", "Modern curb appeal", "Lower exterior maintenance"],
+      "supportTitle": "Built around your home and budget.",
+      "supportText": "We help you compare siding options, colours, profiles, and exterior details so the finished project feels clean, durable, and right for your home.",
+      "supportBadge": "Exterior support",
+      "supportBadgeText": "A better envelope, cleaner finish, and practical guidance from quote to completion."
+    },
+    "cleaning": {
+      "title": "Cleaning Plan",
+      "summary": "Clear glass, clean surfaces, and dependable maintenance.",
+      "heading": "Professional exterior cleaning.",
+      "body": "Professional cleaning services for windows and exterior surfaces. Available as one-time service or scheduled maintenance plans.",
+      "eyebrow": "Exterior care",
+      "detail": "Our cleaning plans help keep your home brighter, fresher, and easier to maintain through Ottawa's changing seasons. We focus on careful glass cleaning, frames, sills, and exterior details so your windows and entry areas look clean from inside and outside.",
+      "benefits": ["Interior and exterior glass", "Frames, tracks, and sills", "One-time or seasonal visits"],
+      "mainImageAlt": "Clean residential window glass",
+      "accentImageAlt": "Window cleaning service in progress",
+      "servicesTitle": "What We Clean",
+      "servicesText": "Choose a focused visit or build a practical maintenance plan around the surfaces that need the most attention.",
+      "services": [
+        { "title": "Window Glass", "text": "Detailed cleaning for exterior and interior glass to remove dust, streaks, fingerprints, and everyday buildup." },
+        { "title": "Frames and Sills", "text": "Careful attention around the edges of your windows where dirt, pollen, and debris often collect." },
+        { "title": "Exterior Touch-Ups", "text": "Support for visible exterior surfaces around windows and doors so the whole area feels refreshed." }
+      ],
+      "careTitle": "Simple maintenance, cleaner results.",
+      "careText": "A regular cleaning plan helps preserve the look of your windows and exterior features after installation. We recommend a schedule based on your home, surrounding trees, road dust, and how much sun and weather your glass receives.",
+      "careBadge": "Seasonal care",
+      "careBadgeText": "A brighter home with less buildup and fewer last-minute cleanups.",
+      "careImageAlt": "Bright clean home window",
+      "steps": [
+        { "title": "Review the home", "text": "We confirm the windows, doors, and exterior areas you want cleaned." },
+        { "title": "Clean with care", "text": "Our team works methodically around glass, frames, and sills." },
+        { "title": "Plan the next visit", "text": "For maintenance clients, we recommend a simple seasonal schedule." }
+      ]
+    }
+  },
+  "windows": {
+    "title": "Windows",
+    "summary": "Windows that bring natural light, comfort, style, and energy efficiency to Ottawa homes.",
+    "items": [
+      { "title": "Awning Windows", "text": "Ideal for ventilation even during rain. Perfect for bathrooms and basements." },
+      { "title": "Bay & Bow Windows", "text": "Expand interior space and bring in more natural light with a panoramic view." },
+      { "title": "Casement Windows", "text": "Provide generous airflow, strong seals, and reliable energy performance." },
+      { "title": "End-Vent Windows", "text": "Allow airflow from side openings while maintaining a modern look." },
+      { "title": "Slider & Double Slider Windows", "text": "Easy to operate and perfect for wide openings." },
+      { "title": "Hung & Double Hung Windows", "text": "Classic style with vertical sliding functionality and easy cleaning." }
+    ],
+    "moreTitle": "Explore More Window Styles",
+    "moreText": "Compare other window options and choose the style that fits your home, light, airflow, and budget.",
+    "details": {
+      "awning": {
+        "eyebrow": "Window style",
+        "heading": "Fresh air, even when the weather changes.",
+        "body": "Awning windows open outward from the bottom, helping you bring in ventilation while keeping light rain outside. They are a smart choice for bathrooms, basements, and rooms where privacy and airflow both matter.",
+        "benefits": ["Great ventilation", "Rain-friendly opening", "Ideal for compact spaces"]
+      },
+      "bay-bow": {
+        "eyebrow": "Window style",
+        "heading": "More light, more depth, more character.",
+        "body": "Bay and bow windows extend the room visually and physically, creating a brighter view and a natural focal point. They are ideal for living rooms, dining areas, and spaces where you want comfort with curb appeal.",
+        "benefits": ["Panoramic views", "Adds interior space", "Strong curb appeal"]
+      },
+      "casement": {
+        "eyebrow": "Window style",
+        "heading": "Clean design with a strong weather seal.",
+        "body": "Casement windows swing open from the side for excellent airflow and close tightly for reliable energy performance. They fit modern and traditional homes, especially where comfort and efficiency are priorities.",
+        "benefits": ["Excellent airflow", "Energy-efficient seal", "Easy operation"]
+      },
+      "end-vent": {
+        "eyebrow": "Window style",
+        "heading": "Wide views with practical side ventilation.",
+        "body": "End-vent windows combine a broad fixed center view with operable side sections. They are a strong option for larger openings where you want natural light, outdoor visibility, and flexible airflow.",
+        "benefits": ["Wide glass area", "Side ventilation", "Modern exterior look"]
+      },
+      "slider": {
+        "eyebrow": "Window style",
+        "heading": "Smooth operation for wide openings.",
+        "body": "Slider and double slider windows move horizontally, making them easy to use in bedrooms, basements, and wide wall openings. Their simple design offers practical ventilation with a clean profile.",
+        "benefits": ["Space-saving design", "Easy to open", "Works well for wide rooms"]
+      },
+      "hung": {
+        "eyebrow": "Window style",
+        "heading": "Classic style with everyday flexibility.",
+        "body": "Hung and double hung windows offer a timeless look with vertical operation. They are popular for bedrooms and traditional facades, with options that make ventilation and cleaning easier.",
+        "benefits": ["Classic appearance", "Flexible ventilation", "Easy maintenance"]
+      }
+    }
+  },
+  "doors": {
+    "title": "Doors",
+    "summary": "Door systems designed to improve curb appeal, comfort, security, and energy efficiency.",
+    "items": [
+      { "title": "Front Doors", "text": "Secure, stylish, and energy-efficient entry solutions that make a strong first impression." },
+      { "title": "Patio Doors", "text": "Smooth sliding or swinging doors that bring light in and connect indoor and outdoor spaces." },
+      { "title": "Garage Doors", "text": "Durable and insulated doors designed for performance, security, and curb appeal." }
+    ],
+    "moreTitle": "Explore More Door Options",
+    "moreText": "Compare entry, patio, and garage door solutions for comfort, security, and curb appeal.",
+    "details": {
+      "front": {
+        "eyebrow": "Door style",
+        "heading": "A stronger first impression for your home.",
+        "body": "Front doors shape the way your home feels from the street and from the inside. We help you choose an entry system that improves security, weather protection, energy efficiency, and the overall look of your home.",
+        "benefits": ["Secure entry", "Energy-conscious design", "Custom curb appeal"]
+      },
+      "patio": {
+        "eyebrow": "Door style",
+        "heading": "Bring more light into everyday living.",
+        "body": "Patio doors connect your indoor and outdoor spaces with smooth operation, natural light, and reliable insulation. They are ideal for kitchens, dining rooms, living rooms, and backyard access points.",
+        "benefits": ["Smooth operation", "Natural light", "Indoor-outdoor connection"]
+      },
+      "garage": {
+        "eyebrow": "Door style",
+        "heading": "Performance, security, and curb appeal in one upgrade.",
+        "body": "Garage doors have a major impact on comfort, safety, and the appearance of your home. We install durable options designed for Ottawa weather, daily use, and a cleaner exterior finish.",
+        "benefits": ["Durable construction", "Insulated comfort", "Improved exterior look"]
+      }
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "summary": "A closer look at windows, doors, siding, and completed exterior projects.",
+    "categories": {
+      "windows": "Windows",
+      "doors": "Doors",
+      "projects": "Projects"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "summary": "Tell us about your project and our Ottawa team will follow up.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "map": "Map to FENHAB Solutions",
+    "form": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "message": "Message",
+      "success": "Thank you. Your request is ready to be sent."
+    }
+  },
+  "footer": {
+    "summary": "Premium windows, doors, garage doors, siding, and exterior services for homes across Ottawa and the surrounding area.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "© 2026 FENHAB Solutions Inc. All rights reserved.",
+    "region": "Serving Ottawa, Ontario",
+    "hoursTitle": "Working Hours",
+    "hours": [
+      "Mon-Fri: 9 AM - 6 PM",
+      "Saturday: 9 AM - 4 PM",
+      "Sunday: Closed"
+    ],
+    "appointment": "Office visits by appointment only."
+  }
+}

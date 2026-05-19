@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="FENHAB Solutions Inc. provides premium windows, doors, siding, cleaning plans, and exterior services in Ottawa." />
+    <title>FENHAB Solutions Inc.</title>
+    <link rel="preload" href="/pictures/Logo.jpg" as="image" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="/en/" data-route="home" aria-label="FENHAB Solutions">
+        <img src="/pictures/Logo.jpg" alt="FENHAB Solutions logo" />
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-panel" id="navPanel" aria-label="Main navigation">
+        <div class="nav-links" id="navLinks"></div>
+        <div class="header-actions">
+          <a class="header-phone" href="tel:6134541237">613-454-1237</a>
+          <div class="language-switcher" id="languageSwitcher" aria-label="Language switcher"></div>
+          <a class="btn btn-accent header-cta" id="headerCta" href="#quote"></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="app" class="page-shell"></main>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+
+    <a class="sticky-mobile-cta" id="stickyQuote" href="#quote"></a>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
